@@ -15,7 +15,6 @@ env:
   GO_VERSION: "1.25"
   GO_TASK_VERSION: "v3.39.2"
   GO_TEMPL_VERSION: "v0.2.793"
-  GO_CI_LINT_VERSION: "v2.7.2"
 
 jobs:
   fmtcheck:
@@ -46,8 +45,6 @@ jobs:
       - run: echo "$HOME/go/bin" >> "$GITHUB_PATH"
       - run: task build
       - uses: golangci/golangci-lint-action@v9
-        with:
-          version: ${{ env.GO_CI_LINT_VERSION }}
 
   test:
     runs-on: ubuntu-latest
