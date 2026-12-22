@@ -14,7 +14,7 @@ concurrency:
 env:
   GO_VERSION: "1.25"
   GO_TASK_VERSION: "v3.39.2"
-  GO_TEMPL_VERSION: "v0.2.778"
+  GO_TEMPL_VERSION: "v0.2.793"
   GO_CI_LINT_VERSION: "v2.7.2"
 
 jobs:
