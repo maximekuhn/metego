@@ -45,8 +45,6 @@ jobs:
       - run: ./ci/install_tools.sh ${{ env.GO_VERSION }} ${{ env.GO_TASK_VERSION }} ${{ env.GO_TEMPL_VERSION }}
       - run: echo "$HOME/go/bin" >> "$GITHUB_PATH"
       - run: task build
-      # not sure why, but it requires to do this before running the linter
-      - run: go mod tidy && go mod vendor
       - uses: golangci/golangci-lint-action@v9
         with:
           version: ${{ env.GO_CI_LINT_VERSION }}
