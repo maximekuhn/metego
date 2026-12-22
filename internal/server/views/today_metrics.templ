@@ -58,5 +58,5 @@ templ SunsetSunrise(sunset, sunrise int64) {
 
 func timestampToDate(timestamp int64) string {
 	t := time.Unix(timestamp, 0)
-	return fmt.Sprintf("%d:%d", t.Hour(), t.Minute())
+	return fmt.Sprintf("%02d:%02d", t.Hour(), t.Minute())
 }
